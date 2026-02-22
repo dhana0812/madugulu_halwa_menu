@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" 
+        content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Veda's Madugula Halwa Menu</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff8f0;
+      color: #333;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(135deg, #ff9800, #f44336);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      width: 100%;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+
+    header:hover {
+      transform: scale(1.01);
+    }
+
+    header h1 {
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: clamp(1rem, 2vw, 1.3rem);
+      font-style: italic;
+    }
+
+    .container {
+      width: 90%;       /* reduced width for all devices */
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 1rem;
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+      width: 100%;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      padding: 1.5rem;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 18px rgba(0,0,0,0.2);
+    }
+
+    .card h2 {
+      color: #d32f2f;
+      margin-bottom: 0.75rem;
+      font-size: clamp(1.2rem, 2vw, 1.6rem);
+    }
+
+    .prices {
+      list-style: none;
+      margin-bottom: 0.5rem;
+      font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+    }
+
+    .prices li {
+      padding: 0.4rem 0;
+      /* removed border lines */
+    }
+
+    .ingredients, .contact {
+      margin-top: 2rem;
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .ingredients:hover, .contact:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 18px rgba(0,0,0,0.2);
+    }
+
+    .ingredients h3, .contact h3 {
+      color: #ff9800;
+      margin-bottom: 0.75rem;
+      font-size: clamp(1.1rem, 2vw, 1.4rem);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #f44336;
+      color: white;
+      margin-top: 2rem;
+      font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+      width: 100%;
+      box-shadow: 0 -4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+
+    footer:hover {
+      transform: scale(1.01);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .menu { grid-template-columns: 1fr; }
+    }
+
+    @media (min-width: 769px) and (max-width: 1024px) {
+      .menu { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (min-width: 1025px) {
+      .menu { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    /* Sticky Order Button */
+    .order-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #ff9800;
+      color: white;
+      padding: 0.8rem 1.2rem;
+      border-radius: 50px;
+      font-size: 1rem;
+      text-decoration: none;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: background 0.3s ease, transform 0.3s ease;
+    }
+
+    .order-btn:hover {
+      background: #f44336;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Veda's Madugula Halwa</h1>
+    <p>Pure Ingredients • Sublime Flavour</p>
+  </header>
+
+  <div class="container">
+    <section class="menu">
+      <div class="card">
+        <h2>Kaju Halwa</h2>
+        <ul class="prices">
+          <li>1 Kg – ₹1100</li>
+          <li>½ Kg – ₹600</li>
+          <li>¼ Kg – ₹350</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Dryfruit Halwa</h2>
+        <ul class="prices">
+          <li>1 Kg – ₹1100</li>
+          <li>½ Kg – ₹600</li>
+          <li>¼ Kg – ₹350</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Organic Bellam Dry Fruit Halwa</h2>
+        <ul class="prices">
+          <li>1 Kg – ₹1200</li>
+          <li>½ Kg – ₹650</li>
+          <li>¼ Kg – ₹350</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="ingredients">
+      <h3>Ingredients</h3>
+      <p>Wheat Milk, Cow Ghee, Sakam, Kaju, Pista, Organic Bellam, Watermelon Seeds, Pumpkin Seeds</p>
+    </section>
+
+    <section class="contact">
+      <h3>Contact & Delivery</h3>
+      <p>📞 +91 81791 61113 / 97034 61113</p>
+      <p>Delivery available all over Andhra Pradesh & Telangana</p>
+      <p>Instagram: @vedas_madugula_halwa</p>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Veda's Madugula Halwa</p>
+  </footer>
+
+  <!-- Sticky Order Button -->
+  <a href="https://wa.me/918179161113?text=Hello%20I%20want%20to%20order%20halwa" 
+     class="order-btn">Order Now</a>
+</body>
+</html>
