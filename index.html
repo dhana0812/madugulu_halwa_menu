@@ -41,7 +41,7 @@
     }
 
     .container {
-      width: 90%;       /* reduced width for all devices */
+      width: 90%;
       max-width: 1000px;
       margin: 0 auto;
       padding: 1rem;
@@ -82,7 +82,6 @@
 
     .prices li {
       padding: 0.4rem 0;
-      /* removed border lines */
     }
 
     .ingredients, .contact {
@@ -121,7 +120,6 @@
       transform: scale(1.01);
     }
 
-    /* Responsive adjustments */
     @media (max-width: 768px) {
       .menu { grid-template-columns: 1fr; }
     }
@@ -134,7 +132,6 @@
       .menu { grid-template-columns: repeat(3, 1fr); }
     }
 
-    /* Sticky Order Button */
     .order-btn {
       position: fixed;
       bottom: 20px;
@@ -153,6 +150,10 @@
       background: #f44336;
       transform: scale(1.05);
     }
+
+    .contact p strong {
+      color: #d32f2f;
+    }
   </style>
 </head>
 <body>
@@ -166,27 +167,27 @@
       <div class="card">
         <h2>Kaju Halwa</h2>
         <ul class="prices">
-          <li>1 Kg – ₹1100</li>
-          <li>½ Kg – ₹600</li>
-          <li>¼ Kg – ₹350</li>
+          <li>1 Kg – ₹550</li>
+          <li>½ Kg – ₹300</li>
+          <li>¼ Kg – ₹160</li>
         </ul>
       </div>
 
       <div class="card">
         <h2>Dryfruit Halwa</h2>
         <ul class="prices">
-          <li>1 Kg – ₹1100</li>
-          <li>½ Kg – ₹600</li>
-          <li>¼ Kg – ₹350</li>
+          <li>1 Kg – ₹700</li>
+          <li>½ Kg – ₹350</li>
+          <li>¼ Kg – ₹200</li>
         </ul>
       </div>
 
       <div class="card">
         <h2>Organic Bellam Dry Fruit Halwa</h2>
         <ul class="prices">
-          <li>1 Kg – ₹1200</li>
-          <li>½ Kg – ₹650</li>
-          <li>¼ Kg – ₹350</li>
+          <li>1 Kg – ₹800</li>
+          <li>½ Kg – ₹400</li>
+          <li>¼ Kg – ₹220</li>
         </ul>
       </div>
     </section>
@@ -198,9 +199,10 @@
 
     <section class="contact">
       <h3>Contact & Delivery</h3>
-      <p>📞 +91 81791 61113 / 97034 61113</p>
-      <p>Delivery available all over Andhra Pradesh & Telangana</p>
-      <p>Instagram: @vedas_madugula_halwa</p>
+      <p>📞 +91 7997418963 / 9704664333</p>
+      <p>🚚 Delivery available all over Andhra Pradesh & Telangana</p>
+      <p>📸 Instagram: @vedas_madugula_halwa</p>
+      <p><strong>Note:</strong> Shipping charges extra</p>
     </section>
   </div>
 
@@ -208,7 +210,6 @@
     <p>&copy; 2026 Veda's Madugula Halwa</p>
   </footer>
 
-  <!-- Sticky Order Button -->
   <a href="https://wa.me/917997418963?text=Hello%20I%20want%20to%20order%20halwa" 
      class="order-btn">Order Now</a>
 </body>
